@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Bootstrap 5 Example</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+  <style>
+    .box1{
+        height: 200px;
+        width: 300px;
+    }
+    .box2{
+      display: flex;
+      margin: auto;
+    }
+    .box3{
+      height: 150px;
+      width: 150px;
+    }
+    .container{
+      font-size: 20px;
+    }
+    h2{
+      font-size:21px
+    }
+    h3{
+        font-size: 15px;
+    }
+    h4{
+        font-size: 10px;
+    }
+    .card{
+      background-color: lightblue;
+    }
+    iframe{
+      width: 230px;
+    }
+    .footer__primary {
+    background: var(--school-blue);
+    border-top: 4px solid var(--school-green-accent);
+    font-size: 20px;
+}
+.footer__primary {
+    color: #fff;
+    background: #0a478e;
+    flex-direction: column;
+    align-items: center;
+    font-size: 25px;
+}
+.b-pagination, .footer__primary {
+    justify-content: center;
+    display: flex
+;
+}
+article, aside, figcaption, figure, footer, header, hgroup, legend, main, nav, section {
+    display: block;
+}
+*, :after, :before {
+    box-sizing: border-box;
+}
+user agent stylesheet
+footer {
+    display: block;
+    unicode-bidi: isolate;
+}
+#carouselExample .carousel-item img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+}
+  </style>
+  
+</head>
+<body>
+
+<div class="container-fluid p-5  text-white text-center " style="background: linear-gradient(135deg, #ffffff, #0072ff)"> 
+  
+  <img class="box3" src="logo.jpg">
+  <h1>TRƯỜNG TRUNG CẤP KINH TẾ KỸ THUẬT QUẬN 12</h1>
+  <h2 style="color: gold;">"ĐẠT TIÊU CHUẨN KIỂM ĐỊNH CHẤT LƯỢNG CƠ SỞ GIÁO DỤC NGHỀ NGHIỆP"</h2>
+  <h3>Technical
+    •
+    Economic
+    •
+    College</h3>
+</div>
+
+<!-- nav -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html"><i class="bi bi-house"></i>Giới Thiệu</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Cơ cấu tổ chức</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Đào tạo</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Đảm bảo chất lượng
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#">Action</a></li>
+              <li><a class="dropdown-item" href="#">Another action</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#">Something else here</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true"> <i class="bi bi-book"></i>Ngành nghề</a>
+          </li>
+        </ul>
+        <form class="d-flex">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+          <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+  <div class="container">
+  <div class="container mt-5">
+    <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="3000">
+      <img src="2026.jpg" class="d-block w-100">
+    </div>
+    <div class="carousel-item" data-bs-interval="2000">
+      <img src="2026 h2.jpg" class="d-block w-100">
+    </div>
+    <div class="carousel-item" data-bs-interval="4000">
+      <img src="2026 h3.jpg" class="d-block w-100">
+    </div>
+    <div class="carousel-item" data-bs-interval="1000">
+      <img src="2026 h4.jpg" class="d-block w-100">
+    </div>
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+  </div>
+  
+<!-- nav -->
+<div class="container mt-5 ">
+    <div class="row">
+      <div class="col-md-3 ">
+        <div class="card">
+            <img class="box1" src="thietkeweb.jpg" alt=""    >
+            <div class="card-body">
+        <h3>Quản lý và thiết kế website</h3>
+        <a href="gioithieu1.html" class="card-link">Tìm hiểu thêm</a>
+             </div>
+        </div>  
+      </div>
+      <div class="col-md-3 ">
+        <div class="card">
+            <img class="box1" src="tkdh.jpg" alt="" width="300px">
+            <div class="card-body">
+        <h3>Thiết kế đồ họa</h3> 
+        <a href="gioithieu2.html" class="card-link">Tìm hiểu thêm</a>
+             </div>
+        </div>  
+      </div>
+      <div class="col-md-3 ">
+        <div class="card">
+            <img class="box1" src="ketoan.jpg" alt="" width="285px">
+            <div class="card-body">
+        <h3>Kế toán</h3> 
+        <a href="#" class="card-link">Tìm hiểu thêm</a>
+             </div>
+        </div>  
+      </div>
+      <div class="col-md-3 ">
+        <div class="card">
+            <img class="box1" src="taichinhnganhang.jpg" alt="" width="290px">
+            <div class="card-body">
+        <h3>Tài chính ngân hàng</h3> 
+        <a href="#" class="card-link">Tìm hiểu thêm</a>
+             </div>
+        </div>
+      </div>
+    </div>
+    <div class="row">
+        <div class="col-md-3 ">
+          <div class="card">
+              <img class="box1" src="diencongnghiepvadandung.jpg" alt="" width="300px">
+              <div class="card-body">
+          <h3>Điện công nghiệp và dân dụng</h3>
+          <a href="#" class="card-link">Tìm hiểu thêm</a>
+               </div>
+          </div>  
+        </div>
+        <div class="col-md-3 ">
+          <div class="card">
+              <img class="box1" src="dienlanh.jpg" alt="" width="235px">
+              <div class="card-body">
+          <h3>Điện lạnh</h3> 
+          <a href="gioithieu5.html" class="card-link">Tìm hiểu thêm</a>
+               </div>
+          </div>  
+        </div>
+        <div class="col-md-3 ">
+          <div class="card">
+              <img class="box1" src="oto.jpg" alt="" width="300px">
+              <div class="card-body">
+          <h3>Ô tô</h3> 
+          <a href="gioithieu3.html" class="card-link">Tìm hiểu thêm</a>
+               </div>
+          </div>  
+        </div>
+        <div class="col-md-3 ">
+          <div class="card">
+              <img class="box1" src="banhangsieuthi.jpg" alt="" width="260px">
+              <div class="card-body">
+          <h3>Bán hàng siêu thị</h3> 
+          <a href="#" class="card-link">Tìm hiểu thêm</a>
+               </div>
+          </div>
+        </div>
+        <div class="col-md-3 ">
+          <div class="card">
+              <img class="box1" src="kythuatphache.jpg" alt="" width="260px">
+              <div class="card-body">
+          <h3>Kỹ thuật pha chế</h3> 
+          <a href="#" class="card-link">Tìm hiểu thêm</a>
+               </div>
+          </div>
+        </div>
+        <div class="col-md-3 ">
+          <div class="card">
+              <img class="box1" src="nhahangkhachsan.jpg" alt="" width="260px">
+              <div class="card-body">
+          <h3>Nhà hàng khách sạn</h3> 
+          <a href="#" class="card-link">Tìm hiểu thêm</a>
+               </div>
+          </div>
+        </div>
+        <div class="col-md-3 ">
+          <div class="card">
+              <img class="box1" src="Quantriluhanh.jpg" alt="" width="260px">
+              <div class="card-body">
+          <h3>Quản trị lữ hành</h3> 
+          <a href="gioithieu4.html" class="card-link">Tìm hiểu thêm</a>
+               </div>
+          </div>
+        </div>
+        <div class="col-md-3 ">
+          <div class="card">
+              <img class="box1" src="huongdandulich.jpg" alt="" width="260px">
+              <div class="card-body">
+          <h3>Hướng dẫn du lịch</h3> 
+          <a href="#" class="card-link">Tìm hiểu thêm</a>
+               </div>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+  <div class="col-md-12">
+  
+  <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal" style="background: linear-gradient(135deg, #ffffff, #0072ff);">
+    Chi Nhánh
+  </button>
+  </div>
+</div>
+</div>
+</div>
+<!-- FOOTER CŨ -->
+<!-- <footer class="row row-cols-1 row-cols-sm-2 row-cols-md-5 py-5 my-5 border-top" style="background: linear-gradient(135deg, #ffffff, #0072ff)" >  
+<div class="col mb-3"></div> 
+<div class="col mb-3"> <a href="\" class="d-flex align-items-center mb-3 link-body-emphasis text-decoration-none" aria-label="Bootstrap"> 
+<svg class="bi me-2" width="40" height="32" aria-hidden="true"><use xlink:href="#bootstrap"></use></svg> </a> 
+<p class="text-body-secondary">© 2026</p> </div><div class="col mb-3"> <h5>Section</h5> <ul class="nav flex-column"> 
+<li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Home</a></li> 
+<li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Features</a></li> 
+<li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Pricing</a></li> 
+<li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">FAQs</a></li> 
+<li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">About</a></li> </ul> </div> 
+<div class="col mb-3"> <h5>Section</h5> <ul class="nav flex-column"> 
+<li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Home</a></li> 
+<li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Features</a></li> 
+<li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Pricing</a></li> 
+<li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">FAQs</a></li> 
+<li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">About</a></li> </ul> </div> 
+<div class="col mb-3"> <h5>Section</h5> <ul class="nav flex-column"> 
+<li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Home</a></li> 
+<li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Features</a></li> 
+<li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Pricing</a></li> 
+<li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">FAQs</a></li> <li class="nav-item mb-2"><a href="#"></a>
+</footer> -->
+<footer class="footer__primary" data-v-ce694750="" style="background: linear-gradient(135deg, #ffffff, #0072ff)">
+  <div class="footer__primary-group"><div class="row footer__primary-group-wrapper">
+  <div class="col-lg-9 col-md-6 footer__primary-group-item"><div class="footer__primary-item-title"> TRƯỜNG CAO ĐẲNG TRẦN ĐẠI NGHĨA </div>
+  <div class="footer-addresses"><ul><li><u class="h6 font-weight-bold">Cơ sở 1</u></li><li>Địa chỉ: 592 Nguyễn Ảnh Thủ, Phường Trung Mỹ Tây</li>
+  <li>Điện thoại: (028) 37.189.289</li><li>Hotline: 08.88.77.50.50</li><li>Email: tuyensinh@dttec.edu.vn</li></ul>
+  <ul><li><u class="h6 font-weight-bold">Cơ sở 2</u></li>
+  <li>Địa chỉ: Số 36 Nguyễn Văn Vân (HT11), KP 3, Phường Tân Thới Hiệp</li>
+  <li>Điện thoại: (028) 37.189.289</li><li>Hotline: 08.88.77.50.50</li>
+  <li>Email: tuyensinh@dttec.edu.vn</li></ul></div></div>
+  <div class="col-lg-3 col-md-6 footer__primary-group-item"><div class="footer__primary-item-title">Facebook</div><iframe title="Trang Facebook của trường" loading="lazy" src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Ftcktktq12%2F&amp;tabs&amp;width=300&amp;height=300&amp;small_header=false&amp;adapt_container_width=true&amp;hide_cover=false&amp;show_facepile=false&amp;appId=2207825149289705" width="100%" style="border:none;overflow:hidden;" scrolling="no" frameborder="0" allowtransparency="true" allow="encrypted-media"></iframe> Đang online: 2</div></div></div>
+  <div class="footer__primary-copyright"> © 2026 Bản quyền thuộc về Trường TC KTKT Quận 12. | Thiết kế bởi Khoa Công Nghệ Thông Tin </div>
+  <div class="phonering-alo-phone phonering-alo-green phonering-alo-show" id="phonering-alo-phoneIcon"><div class="phonering-alo-ph-circle"></div><div class="phonering-alo-ph-circle-fill"></div>
+  <a href="tel:0888775050" class="pps-btn-img" title="Liên hệ"><div class="phonering-alo-ph-img-circle"></div></a></div>
+  <a class="tuyensinh-wrapper" href="https://dttec.phanmemdaotao.edu.vn/tuyensinh.htm" target="_blank" rel="noopener noreferrer">
+  <div class="icon"><i class="fas fa-clipboard-list"></i></div><div class="text">Đăng ký tuyển sinh</div></a>
+</footer>
+      <!-- Modal Header -->
+  <div class="modal" id="myModal">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title">Nếu yêu thích những ngành nghề này hãy tới</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+
+      <!-- Modal body -->
+        <section class="container-fluid contact__primary body__section_wrapper" data-reveal=""><h3 class="contact__primary_title">Chi nhánh</h3><div class="row contact__primary_background"><div class="contact__primary_item col-xs-12 col-lg-6 col-md-6"><h6 class="contact__primary_branch"><i class="fas fa-map-marker"></i> Cơ sở 2</h6><iframe class="contact__primary_maps" loading="lazy" title="Bản đồ Cơ sở 2" src="https://maps.google.com/maps?q=Số 36 Nguyễn Văn Vân (HT11), KP 3, Phường Tân Thời Hiệp&amp;t=&amp;z=13&amp;ie=UTF8&amp;iwloc=&amp;output=embed" frameborder="0" scrolling="no" marginheight="0" marginwidth="0">Số 36 Nguyễn Văn Vân (HT11), KP 3, Phường Tân Thời Hiệp</iframe><div class="contact_primary-groups"><p><i class="fas fa-map"></i> Địa chỉ: Số 36 Nguyễn Văn Vân (HT11), KP 3, Phường Tân Thời Hiệp</p><p><i class="fas fa-phone"></i> Điện thoại: <a href="tel:02837189289">(028)37.189.289</a> - Hotline: <a href="tel:0888775050">08.88.77.50.50</a></p><p><i class="fas fa-envelope"></i> Email: tuyensinh@dttec.edu.vn </p></div></div>
+        <div class="contact__primary_item col-xs-12 col-lg-6 col-md-6"><h6 class="contact__primary_branch"><i class="fas fa-map-marker"></i> Cơ sở 1</h6><iframe class="contact__primary_maps" loading="lazy" title="Bản đồ Cơ sở 1" src="https://maps.google.com/maps?q=592 Nguyễn Ảnh Thủ, Phường Trung Mỹ Tây&amp;t=&amp;z=13&amp;ie=UTF8&amp;iwloc=&amp;output=embed" frameborder="0" scrolling="no" marginheight="0" marginwidth="0">592 Nguyễn Ảnh Thủ, Phường Trung Mỹ Tây</iframe><div class="contact_primary-groups"><p><i class="fas fa-map"></i> Địa chỉ: 592 Nguyễn Ảnh Thủ, Phường Trung Mỹ Tây</p><p><i class="fas fa-phone"></i> Điện thoại: <a href="tel:02837189289">(028)37.189.289</a> - Hotline: <a href="tel:0888775050">08.88.77.50.50</a></p><p><i class="fas fa-envelope"></i> Email: tuyensinh@dttec.edu.vn </p></div></div></div></section>
+
+      <!-- Modal footer -->
+        <div class="modal-footer">
+          <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
